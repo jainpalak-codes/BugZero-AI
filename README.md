@@ -1,4 +1,4 @@
-# 🛡️ BugZero AI
+# **🛡️ BugZero AI**
 
 ### Code Quality & Security Analyzer
 
@@ -175,6 +175,4 @@ The results depend on the detection rules currently implemented. Some issues may
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Better code starts with better visibility. 🛡️\</strong>
-\</p>
+### **🛡️ Better code starts with better visibility.**
